@@ -64,6 +64,7 @@
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - An open-source, local-first toolkit for agent-driven video composition, editing, and transcription.
 - [Shotcut](https://shotcut.org/) - A free, open-source video editor with extensive features and support for FFmpeg.
 - [Avid Pro Tools](https://www.avid.com/pro-tools) - A digital audio workstation for music and sound production.
+- [Sekans](https://sekansmedia.com/) - A Windows video editor for long recordings that removes silent parts automatically, generates captions, and keeps every cut editable on a multi-track timeline.
 
 ## Virtual Reality and 3D
 

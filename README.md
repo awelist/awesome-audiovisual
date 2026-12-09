@@ -64,6 +64,7 @@
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - An open-source, local-first toolkit for agent-driven video composition, editing, and transcription.
 - [Shotcut](https://shotcut.org/) - A free, open-source video editor with extensive features and support for FFmpeg.
 - [Avid Pro Tools](https://www.avid.com/pro-tools) - A digital audio workstation for music and sound production.
+- [Cinema LUT CLI](https://github.com/pjrpjr/cinema-lut-cli) - A zero-dependency, MIT-licensed Python and Node.js CLI for generating standard 17x17x17 and 33x33x33 .CUBE 3D LUTs for DaVinci Resolve, Adobe Premiere Pro, CapCut, and FFmpeg.
 
 ## Virtual Reality and 3D
 

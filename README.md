@@ -39,6 +39,7 @@
 - [Librosa](https://librosa.org/) - A Python library for analyzing and processing audio signals.
 - [SuperCollider](https://supercollider.github.io/) - A platform for audio synthesis and algorithmic composition.
 - [PortAudio](http://www.portaudio.com/) - A free, cross-platform, open-source library for real-time audio input and output.
+- [Qiayan Audio Converter](https://tools.qiayanai.com/tools/audio-converter/) - Browser-based converter between MP3, WAV, M4A, OGG and FLAC that keeps files on your device.
 
 ## Multimedia Libraries
 

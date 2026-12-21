@@ -64,6 +64,7 @@
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - An open-source, local-first toolkit for agent-driven video composition, editing, and transcription.
 - [Shotcut](https://shotcut.org/) - A free, open-source video editor with extensive features and support for FFmpeg.
 - [Avid Pro Tools](https://www.avid.com/pro-tools) - A digital audio workstation for music and sound production.
+- [BitMatch](https://bitmatchapp.github.io/) - Copies camera cards to multiple drives on macOS, verifies each copy with SHA-256, and exports transfer reports for editors.
 
 ## Virtual Reality and 3D
 

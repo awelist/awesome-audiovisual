@@ -39,6 +39,7 @@
 - [Librosa](https://librosa.org/) - A Python library for analyzing and processing audio signals.
 - [SuperCollider](https://supercollider.github.io/) - A platform for audio synthesis and algorithmic composition.
 - [PortAudio](http://www.portaudio.com/) - A free, cross-platform, open-source library for real-time audio input and output.
+- [Producer MCP](https://github.com/AceDataCloud/ProducerMCP) - Splits a track into vocal and instrumental stems and retrieves the result by task ID through a metered API.
 
 ## Multimedia Libraries
 

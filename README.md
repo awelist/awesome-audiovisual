@@ -80,6 +80,7 @@
 - [YouTube: Video Editing Tutorials](https://www.youtube.com/results?search_query=video+editing+tutorials) - Free tutorials on video editing techniques and software.
 - [OpenCV Documentation](https://docs.opencv.org/) - Comprehensive documentation and tutorials for computer vision and video processing.
 - [Librosa Documentation](https://librosa.org/doc/latest/index.html) - Tutorials and API reference for the Librosa audio analysis library.
+- [Safe Zones for TikTok, Reels and Shorts](https://lumeedit.com/blog/safe-zones-tiktok-reels-shorts) - Safe zone sizes for vertical video with sources, and free transparent PNG templates.
 
 ## Books
 

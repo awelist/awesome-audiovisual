@@ -55,6 +55,7 @@
 - [NGINX with RTMP Module](https://github.com/arut/nginx-rtmp-module) - A module for NGINX that supports RTMP-based streaming.
 - [Wowza Streaming Engine](https://www.wowza.com/products/streaming-engine) - A customizable streaming server for broadcasting live and on-demand video.
 - [Jitsi Meet](https://jitsi.org/) - A free, open-source video conferencing tool with high-quality streaming capabilities.
+- [VixWall NovaStar Port Calculator](https://vixwall.com/tools/novastar-port-calculator) - Free browser tool for sizing NovaStar 1G Ethernet LED video wall ports (8-bit 60 Hz, 10-bit HDR, 120 Hz, hot-backup loops), Cat6/fiber runs, and VX/MX controller tiers.
 
 ## Editing and Post-Production
 

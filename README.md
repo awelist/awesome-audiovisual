@@ -77,6 +77,7 @@
 
 - [Audio Engineering Society (AES)](https://www.aes.org/) - A professional society for audio engineers and enthusiasts.
 - [Coursera: Audio and Video Processing](https://www.coursera.org/courses?query=audio%20video%20processing) - Online courses on audiovisual processing.
+- [Final Cut Pro Export Checks](https://www.macbaram.com/guides/keep-mac-awake-during-render/) - A Mac rendering checklist with a two-range test for stalled Final Cut Pro exports.
 - [YouTube: Video Editing Tutorials](https://www.youtube.com/results?search_query=video+editing+tutorials) - Free tutorials on video editing techniques and software.
 - [OpenCV Documentation](https://docs.opencv.org/) - Comprehensive documentation and tutorials for computer vision and video processing.
 - [Librosa Documentation](https://librosa.org/doc/latest/index.html) - Tutorials and API reference for the Librosa audio analysis library.
